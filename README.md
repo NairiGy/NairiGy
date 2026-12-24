@@ -1,13 +1,33 @@
-# Hi, I'm Nairi
+# Nairi
 
-I develop games in Unity and C#, with a focus on tactical combat, enemy AI, and multiplayer gameplay.
+I work across TypeScript backend development and Unity game development.
 
-## In development
+## Backend Development
 
-**[ArmyRoguelike](https://github.com/NairiGy/ArmyRoguelike)** is a turn-based tactical roguelike about building an army and leading it into battle.
+I work with TypeScript on APIs and backend tooling.
 
-## Other projects
+## Game Development
 
-- **[Stealth Raider AI](https://github.com/NairiGy/stealth-raider-ai)** — A Unity enemy AI demo with patrols, vision-based detection, search, combat, and surrender.
-- **[Tanks](https://github.com/NairiGy/Tanks)** — A multiplayer top-down tank game built with Unity and Mirror.
-- **[Sci-Fi Shooter](https://github.com/NairiGy/sci-fi-shooter)** — A third-person shooter project with enemy AI, vehicles, quests, and a save/load system.
+### [ArmyRoguelike](https://github.com/NairiGy/ArmyRoguelike)
+
+*Unity 6 · C# · In development*
+
+A turn-based tactical roguelike about building an army and leading it into battle.
+
+### [Stealth Raider AI](https://github.com/NairiGy/stealth-raider-ai)
+
+*Unity · C#*
+
+A stealth AI demo that takes an enemy from patrol and detection through search, combat, and surrender.
+
+### [Tanks](https://github.com/NairiGy/Tanks)
+
+*Unity · C# · Mirror*
+
+A multiplayer top-down tank battle game.
+
+### [Sci-Fi Shooter](https://github.com/NairiGy/sci-fi-shooter)
+
+*Unity 6 · C# · URP*
+
+A third-person shooter project with enemy AI, vehicles, a boss fight, quests, and save/load.
