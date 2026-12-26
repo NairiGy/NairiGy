@@ -1,6 +1,9 @@
 ### Backend Development
 
-TypeScript · APIs and backend tooling
+TypeScript · Go
+
+- [HookRelay](https://github.com/NairiGy/hookrelay) · Failed webhook replay and processing verification
+- [Snake Arena](https://github.com/NairiGy/snake-arena) · Real-time multiplayer Snake with a Go server
 
 ### Game Development
 
